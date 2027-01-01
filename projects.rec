@@ -72,6 +72,14 @@ Repo: https://github.com/mofosyne/ttgo_tbeam_openscad_case
 Made: Hand coded
 Builds_on: ideas from earlier T-Beam cases
 
+Name: RoTec
+Blurb: A low-cost LoRa radio board for Meshtastic, built around a rotary encoder and laid out to be easy to follow.
+Image: rotec.jpg
+Alt: Front and back of the RoTec circuit board
+Repo: https://github.com/mofosyne/roTec_pcb
+Made: Hand coded
+Builds_on: fakeTec V5 Rev. B and Jacob's version of it
+
 Name: ARV
 Blurb: Keeps long-term archives on disc, and tracks what is on each one, where it is and when it was last checked.
 Image: arv.jpg
@@ -81,12 +89,11 @@ Repo: https://github.com/mofosyne/arv
 Made: Vibe coded
 Status: Experimental
 
-Name: Political Events, Australia
-Blurb: Public events from Australian parties and advocacy groups, in one calendar you can subscribe to.
-Image: auspol-calendar.jpg
-Alt: A month calendar filled with political and community events
-Site: https://mofosyne.github.io/auspol-calendar/
-Repo: https://github.com/mofosyne/auspol-calendar
+Name: Poster Studio
+Blurb: Pick podcasts, videos and articles, and print them as a one-page poster with a QR code for each.
+Image: poster-studio.jpg
+Alt: The Poster Studio window with a list of demo episodes to pick from
+Repo: https://github.com/mofosyne/podcast-poster-studio
 Made: Vibe coded
 
 Name: YouTube DJ Doubler
@@ -104,3 +111,10 @@ Alt: A printed NFC Message Board sign reading Scan Here
 Repo: https://github.com/mofosyne/NFCMessageBoard
 Made: Hand coded
 Status: Proof of concept
+
+Name: OpenSCAD Parts
+Blurb: My collection of 3D-printable hooks, holders, jigs and adapters, added to since 2018.
+Image: openscad-parts.jpg
+Alt: Four serial port connectors wired together on a black 3D-printed base
+Repo: https://github.com/mofosyne/bk-openscad-repo
+Made: Hand coded

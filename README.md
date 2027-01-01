@@ -1,6 +1,6 @@
 # mofosyne.github.io
 
-Gallery of projects I've made: <https://mofosyne.github.io/>
+Gallery of projects I've started on GitHub: <https://mofosyne.github.io/>
 
 To add or change a project:
 

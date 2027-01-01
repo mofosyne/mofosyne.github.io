@@ -1,0 +1,93 @@
+# One record per card, shown in this order. The site rebuilds when this is pushed to main.
+# Image is a 960x720 file in img/. Site, Builds_on and Status are optional.
+
+%rec: Project
+%key: Name
+%mandatory: Blurb Image Alt Repo
+
+Name: Game Boy Printer Emulator
+Blurb: An Arduino that pretends to be a Game Boy Printer, so you can save Game Boy Camera photos to a computer.
+Image: gameboy-printer.jpg
+Alt: A desk and monitor photographed with a Game Boy Camera, in four shades of grey
+Site: https://mofosyne.github.io/arduino-gameboy-printer-emulator/
+Repo: https://github.com/mofosyne/arduino-gameboy-printer-emulator
+Builds_on: earlier Game Boy Printer research, credited in the readme
+
+Name: OpenTabula
+Blurb: Firmware for an e-paper wall display that fetches and draws its own screens. No cloud, server or account.
+Image: opentabula.jpg
+Alt: A white-framed e-paper display on a wall showing the date, weather and a temperature graph
+Site: https://mofosyne.github.io/opentabula/
+Repo: https://github.com/mofosyne/opentabula
+
+Name: Web Label Editor
+Blurb: Design a label in the browser and print it straight to a DYMO or Brother label printer.
+Image: web-label-editor.jpg
+Alt: The label editor with an address label and QR code on the canvas
+Site: https://mofosyne.github.io/web-label-editor/
+Repo: https://github.com/mofosyne/web-label-editor
+Builds_on: ptouch-print, brother_ql and DYMO's drivers
+
+Name: Offers and Needs Wall
+Blurb: 3D-printed index card holders that turn a shop window into a noticeboard for needs, offers and events.
+Image: offers-needs-wall.jpg
+Alt: Red, yellow and blue card holders in a shop window, headed Needs, Offers and Events
+Repo: https://github.com/mofosyne/OfflineOffersNeedsWall
+
+Name: TagDrop
+Blurb: Fits a small web page, picture or sound inside a QR code, so it can be left somewhere and read offline.
+Image: tagdrop.jpg
+Alt: TagDrop logo, a map pin made of QR code corners
+Site: https://mofosyne.github.io/tagdrop/
+Repo: https://github.com/mofosyne/tagdrop
+
+Name: Keyhole Mounts
+Blurb: No-drill, 3D-printable wall mounts for anything with keyhole slots, such as routers, clocks and frames.
+Image: keyhole-mounts.jpg
+Alt: Render of an orange two-post keyhole mount
+Site: https://mofosyne.github.io/keyhole-mounts/
+Repo: https://github.com/mofosyne/keyhole-mounts
+
+Name: QuickMathJS
+Blurb: A plain text calculator. Write your working as notes and the answers appear in line.
+Image: quickmathjs.jpg
+Alt: Lines of plain text sums with units and their answers
+Site: https://www.quickmathjs.com/
+Repo: https://github.com/mofosyne/QuickMathJS
+Builds_on: math.js, inspired by SpeQ Mathematics
+
+Name: T-Beam Case
+Blurb: An easy-to-print case for LilyGo T-Beam radio boards, with versions for either antenna connector.
+Image: tbeam-case.jpg
+Alt: A black 3D-printed radio case with a small lit screen and a gold antenna connector
+Repo: https://github.com/mofosyne/ttgo_tbeam_openscad_case
+Builds_on: ideas from earlier T-Beam cases
+
+Name: ARV
+Blurb: Keeps long-term archives on disc, and tracks what is on each one, where it is and when it was last checked.
+Image: arv.jpg
+Alt: The ARV window listing archive discs, their locations and last check dates
+Site: https://mofosyne.github.io/arv/
+Repo: https://github.com/mofosyne/arv
+Status: Experimental
+
+Name: Political Events, Australia
+Blurb: Public events from Australian parties and advocacy groups, in one calendar you can subscribe to.
+Image: auspol-calendar.jpg
+Alt: A month calendar filled with political and community events
+Site: https://mofosyne.github.io/auspol-calendar/
+Repo: https://github.com/mofosyne/auspol-calendar
+
+Name: YouTube DJ Doubler
+Blurb: Mix two YouTube videos on a shared timeline, with beat grids and a crossfade you draw yourself.
+Image: youtube-dj-doubler.jpg
+Alt: The YouTube DJ Doubler start screen
+Site: https://mofosyne.github.io/youtube-dj-doubler/
+Repo: https://github.com/mofosyne/youtube-dj-doubler
+
+Name: NFC Message Board
+Blurb: An Android app that turns a cheap NFC tag into a tiny noticeboard. Tap to read, tap again to add a message.
+Image: nfc-message-board.jpg
+Alt: A printed NFC Message Board sign reading Scan Here
+Repo: https://github.com/mofosyne/NFCMessageBoard
+Status: Proof of concept

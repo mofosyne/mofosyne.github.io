@@ -4,7 +4,7 @@ from html import escape
 from pathlib import Path
 
 HERE = Path(__file__).parent
-REQUIRED = ("Name", "Blurb", "Image", "Alt", "Repo")
+REQUIRED = ("Name", "Blurb", "Image", "Alt", "Repo", "Made")
 
 
 def read_records(text):
@@ -27,12 +27,13 @@ def check(p):
 def card(p):
     p = {k: escape(v) for k, v in p.items()}
     main = p.get("Site", p["Repo"])
-    status = f' <span class="status">{p["Status"]}</span>' if "Status" in p else ""
+    tags = "".join(f"<span>{p[f]}</span>" for f in ("Made", "Status") if f in p)
     builds = f'<p class="builds">Builds on {p["Builds_on"]}</p>' if "Builds_on" in p else ""
     source = f'<a class="source" href="{p["Repo"]}" aria-label="{p["Name"]} source code">Source</a>' if "Site" in p else ""
     return f"""<li>
 <img src="img/{p['Image']}" alt="{p['Alt']}" width="960" height="720" loading="lazy">
-<h2><a class="main" href="{main}">{p['Name']}</a>{status}</h2>
+<h2><a class="main" href="{main}">{p['Name']}</a></h2>
+<p class="tags">{tags}</p>
 <p>{p['Blurb']}</p>
 {builds}{source}
 </li>"""

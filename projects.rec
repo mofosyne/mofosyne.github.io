@@ -117,4 +117,20 @@ Blurb: My collection of 3D-printable hooks, holders, jigs and adapters, added to
 Image: openscad-parts.jpg
 Alt: Four serial port connectors wired together on a black 3D-printed base
 Repo: https://github.com/mofosyne/bk-openscad-repo
+Made: Mostly hand coded
+
+Name: OpenSCAD Makefile
+Blurb: Builds every variation of a 3D model in one go, then makes a download page with a preview of each.
+Image: openscad-makefile.jpg
+Alt: A download table with previews of four versions of a 3D-printable coin
+Site: https://mofosyne.github.io/openscad-makefile/
+Repo: https://github.com/mofosyne/openscad-makefile
 Made: Hand coded
+
+Name: Anaglyph Glasses
+Blurb: Forgot your red and cyan glasses? This splits 3D images for each eye using your phone's camera.
+Image: anaglyph-glasses.jpg
+Alt: The app showing one scene twice, in red for the left eye and cyan for the right
+Site: https://mofosyne.github.io/AnaglyphGlasses/
+Repo: https://github.com/mofosyne/AnaglyphGlasses
+Made: Part ChatGPT, part hand coded
